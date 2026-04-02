@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Project</string>
+    <string name="your_bookings">Your Bookings</string>
+
+
+    <string-array name="services_array">
+        <item>Hair Cut</item>
+        <item>Blow Dry</item>
+        <item>Hair Color</item>
+        <item>Manicure</item>
+        <item>Pedicure</item>
+    </string-array>
+
+</resources>

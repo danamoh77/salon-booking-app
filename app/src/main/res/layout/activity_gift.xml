@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF0F6">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- العنوان -->
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Gift Card"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#AD1457"
+            android:layout_marginBottom="8dp" />
+
+        <!-- الرسالة فوق الفورم -->
+        <TextView
+            android:id="@+id/tvMessage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="A special gift from our salon just for you. Relax, glow, and enjoy your pampering time!"
+            android:textSize="14sp"
+            android:textColor="#AD1457"
+            android:layout_marginBottom="16dp" />
+
+        <!-- الكارد (الظرف) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="#FFFFFF"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="24dp">
+
+            <!-- From -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="From:"
+                android:textColor="#AD1457"
+                android:layout_marginBottom="4dp" />
+
+            <EditText
+                android:id="@+id/etFrom"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Your name"
+                android:inputType="textPersonName"
+                android:layout_marginBottom="12dp" />
+
+            <!-- To -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="To:"
+                android:textColor="#AD1457"
+                android:layout_marginBottom="4dp" />
+
+            <EditText
+                android:id="@+id/etTo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Friend name"
+                android:inputType="textPersonName"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Service -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Service:"
+                android:textColor="#AD1457"
+                android:layout_marginBottom="4dp" />
+
+            <EditText
+                android:id="@+id/etService"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="e.g., Hair Cut, Blow Dry..."
+                android:inputType="textCapSentences"
+                android:layout_marginBottom="4dp" />
+
+        </LinearLayout>
+
+        <!-- زر عرض الكارد (الـ Done) -->
+        <Button
+            android:id="@+id/btnShowCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Show Card"
+            android:textAllCaps="false"
+            android:textColor="@android:color/white"
+            android:backgroundTint="#E91E63"
+            android:layout_marginBottom="12dp" />
+
+        <!-- زر الرجوع للمنيو -->
+        <Button
+            android:id="@+id/btnBackToMenu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Back to Menu"
+            android:textAllCaps="false"
+            android:textColor="@android:color/white"
+            android:backgroundTint="#AD1457" />
+
+    </LinearLayout>
+</ScrollView>

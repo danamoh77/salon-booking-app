@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "580127797974",
+    "project_id": "glowsalon-83a8e",
+    "storage_bucket": "glowsalon-83a8e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:580127797974:android:abe1aa1a426516429ccf77",
+        "android_client_info": {
+          "package_name": "com.example.project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCT6kBf25SRWxMHtPRSMPYe1tAuZBDByI4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

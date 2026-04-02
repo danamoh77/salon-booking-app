@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#FFF0F6">
+
+    <!-- العنوان -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Delete Booking"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#AD1457"
+        android:layout_marginBottom="24dp" />
+
+    <!-- عنوان كود الحجز -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Booking Code"
+        android:textStyle="bold"
+        android:textColor="#AD1457"
+        android:layout_marginBottom="4dp" />
+
+    <!-- كود الحجز نفسه -->
+    <TextView
+        android:id="@+id/tvBookingCode"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="BB-XXXXXXX"
+        android:textSize="16sp"
+        android:layout_marginBottom="32dp" />
+
+    <!-- سؤال التأكيد -->
+    <TextView
+        android:id="@+id/tvQuestion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Are you sure you want to delete this booking?"
+        android:textSize="16sp"
+        android:layout_marginBottom="24dp" />
+
+    <!-- زر الحذف -->
+    <Button
+        android:id="@+id/btnConfirmDelete"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Yes, delete"
+        android:textAllCaps="false"
+        android:textColor="@android:color/white"
+        android:backgroundTint="#E91E63"
+        android:layout_marginBottom="16dp" />
+
+    <!-- زر الإلغاء -->
+    <Button
+        android:id="@+id/btnCancelDelete"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="No"
+        android:textAllCaps="false"
+        android:textColor="@android:color/white"
+        android:backgroundTint="#AD1457" />
+
+</LinearLayout>
